@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form - 2011 Style</title>
+    <style>
+        /* Base Reset and Responsive Layout */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: #dbe0e4;
+            /* Classic 2011 radial gradient background */
+            background: radial-gradient(circle, #f4f6f8 0%, #dbe0e4 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Container with structural box-shadows (a hallmark of early CSS3) */
+        .registration-box {
+            background: #f9f9f9;
+            border: 1px solid #c3c9ce;
+            border-radius: 8px;
+            padding: 30px;
+            width: 100%;
+            max-width: 360px;
+            box-sizing: border-box;
+            /* Drop shadow + inset white highlight for a 3D bevel effect */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15), inset 0 1px 0 #ffffff;
+            margin: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #444;
+            /* Subtle letterpress text-shadow effect */
+            text-shadow: 0 1px 0 #ffffff;
+            margin-top: 0;
+            font-size: 24px;
+            border-bottom: 1px solid #d4d4d4;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            /* Fake double-border using box-shadow */
+            box-shadow: 0 1px 0 #ffffff; 
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 6px;
+            text-shadow: 0 1px 0 #ffffff;
+        }
+
+        /* Inputs with inset shadows */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            font-size: 14px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+            box-sizing: border-box;
+            background: #fff;
+            /* Inner shadow to make inputs look recessed */
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.08);
+            /* Hardware accelerated transition for zero-lag interactions */
+            transition: border 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        /* The iconic 2011 blue focus glow */
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="password"]:focus {
+            border-color: #51cbee;
+            outline: none;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1), 0 0 8px rgba(81, 203, 238, 0.6);
+        }
+
+        /* Glossy Button */
+        .btn {
+            width: 100%;
+            padding: 11px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #ffffff;
+            /* Dark text-shadow to make white text pop on blue */
+            text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.3);
+            border: 1px solid #2d6bce;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+            
+            /* Glossy gradient */
+            background: #4787ed;
+            background: linear-gradient(to bottom, #72a5f5 0%, #4787ed 100%);
+            /* Inset white highlight for the "glass" look + slight drop shadow */
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 2px 3px rgba(0, 0, 0, 0.1);
+            transition: background 0.1s ease, box-shadow 0.1s ease;
+        }
+
+        /* Button Hover */
+        .btn:hover {
+            background: #357ae8;
+            background: linear-gradient(to bottom, #5d98f4 0%, #357ae8 100%);
+        }
+
+        /* Button Active (Pressed down state) */
+        .btn:active {
+            background: #2a65cb;
+            border-color: #2151a3;
+            /* Deep inset shadow to look physically pressed */
+            box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.4);
+            text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="registration-box">
+        <h2>Create an Account</h2>
+<form action="RegistrationServlet" method="POST">
+            
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Choose a username" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a password" required>
+            </div>
+
+            <button type="submit" class="btn">Sign Up</button>
+            
+        </form>
+    </div>
+
+</body>
+</html>
